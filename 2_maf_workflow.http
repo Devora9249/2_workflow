@@ -1,0 +1,6 @@
+@_2_maf_workflow_HostAddress = http://localhost:5082
+
+GET {{_2_maf_workflow_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
